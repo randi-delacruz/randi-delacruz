@@ -1,53 +1,28 @@
-## Hey, I'm Randi 
+## Hey, I'm Randi 👋
 
-I'm a product leader working at the intersection of
-technology, business strategy, and organizational
-transformation.
+I'm a product leader interested in how technology can solve meaningful business problems and make work better for people.
 
-💻 I'm a Senior Product Manager at Best Buy, focused on
-enterprise platforms, developer experiences, and
-secure technology enablement.
+💻 By day, I'm a Senior Product Manager at Best Buy, focused on enterprise platforms, developer experience, and secure technology enablement.
 
-🧠 I'm particularly interested in how organizations
-move beyond AI experimentation to meaningful,
-measurable business outcomes.
+🧠 I'm exploring how organizations move beyond AI experimentation to measurable business outcomes — from choosing the right opportunities to building responsible operating models.
 
-🛠️ Outside of work, I build independent strategy case
-studies, decision frameworks, and AI-powered prototypes.
-
-🎓 I'm also pursuing my MBA, connecting technology
-strategy with economics, operations, and business
-performance.
+🎓 I'm also pursuing my MBA, connecting product and technology strategy with economics, operations, and business performance.
 
 🔗 [Explore my strategy portfolio](https://randi-delacruz.github.io/strategy-portfolio/)
 
-### What I'm working on
-
-- Enterprise AI transformation strategies
-- AI opportunity assessment and investment prioritization
-- Responsible AI governance and operating models
-- AI adoption and organizational change
-- AI-powered workflow transformation
-
 ### Selected projects
 
-- [Meridian Commerce](https://github.com/randi-delacruz/strategy-portfolio)
-  — A three-year enterprise AI transformation strategy,
-  including financial modeling, investment prioritization,
-  governance, and interactive decision tools.
-- **Meridian Assist** — An AI-powered IT service desk
-  copilot exploring retrieval-augmented generation,
-  governance, and controlled workflow automation.
-  *(In development)*
+- [**Meridian Commerce**](https://github.com/randi-delacruz/strategy-portfolio) — A three-year enterprise AI transformation case study, with executive recommendations, financial modeling, governance, and interactive decision tools.
+- **Meridian Assist** — An AI service desk copilot exploring retrieval-augmented generation, permission-aware knowledge retrieval, and controlled workflow automation. *Product design and synthetic datasets completed; implementation paused.*
+
+### What I'm exploring
+
+AI transformation strategy · Investment prioritization · Responsible AI · Organizational adoption · Product operations
 
 ### A principle I build by
 
->People first, then technology. Strategy determines
-> whether that opportunity becomes business value.
+> People first, then technology. Strategy determines how technology creates business value.
 
 ---
 
-*All portfolio projects are independently developed
-using fictional business scenarios and synthetic data.
-They do not represent the confidential information
-or strategies of my employers.
+*My portfolio projects are independent explorations using fictional business scenarios and synthetic data. They do not represent the confidential information or strategies of my employers.*
