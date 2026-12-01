@@ -15,6 +15,7 @@ I'm a product leader interested in how technology can solve meaningful business 
 ### Selected projects
 
 - [**Meridian Commerce**](https://github.com/randi-delacruz/strategy-portfolio) — A three-year enterprise AI transformation case study, with executive recommendations, financial modeling, governance, and interactive decision tools.
+- [**Product AI Playbook**](https://github.com/randi-delacruz/product-ai-playbook) — A people-first guide to AI-enabled product management: eight proposed workflows, the HUMAN framework, reusable templates and a tested offline policy prototype. Model and productivity validation remain pending.
 - **Meridian Assist** — An AI service desk copilot exploring retrieval-augmented generation, permission-aware knowledge retrieval, and controlled workflow automation. *Product design and synthetic datasets completed; implementation paused.*
 
 ### What I'm exploring
