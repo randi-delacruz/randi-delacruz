@@ -1,4 +1,4 @@
-## Hey, I'm Randi 👋
+## Hey, I'm Randi 
 
 I'm a product leader interested in how technology can solve meaningful business problems and make work better for people.
 
