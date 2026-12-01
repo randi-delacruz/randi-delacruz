@@ -10,6 +10,8 @@ I'm a product leader interested in how technology can solve meaningful business 
 
 🔗 [Explore my strategy portfolio](https://randi-delacruz.github.io/strategy-portfolio/)
 
+📖 [How I lead, how I think, how I build](https://github.com/randi-delacruz/product-leadership-readme) — My personal leadership philosophy and guide to working with me.
+
 ### Selected projects
 
 - [**Meridian Commerce**](https://github.com/randi-delacruz/strategy-portfolio) — A three-year enterprise AI transformation case study, with executive recommendations, financial modeling, governance, and interactive decision tools.
